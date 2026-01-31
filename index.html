@@ -1,0 +1,35 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <title>My Personal Blog</title>
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <link rel="stylesheet" href="style.css">
+</head>
+<body>
+
+<header>
+  <h1>My Personal Blog</h1>
+  <p>Student | Learner</p>
+  <button onclick="toggleDark()">🌙 Dark Mode</button>
+</header>
+
+<div class="container">
+
+  <div class="add-post">
+    <h2>➕ Add New Blog Post</h2>
+    <input id="title" placeholder="Post title">
+    <textarea id="content" rows="4" placeholder="Write your blog..."></textarea>
+    <input type="file" id="image" accept="image/*">
+    <button onclick="addPost()">Publish</button>
+  </div>
+
+  <div id="posts"></div>
+
+</div>
+
+<footer>© 2026 My Blog</footer>
+
+<script src="app.js"></script>
+</body>
+</html>
